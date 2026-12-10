@@ -14,7 +14,7 @@
 - 👯 I'm looking to collaborate on **open-source projects**
 - 💬 Ask me about **Web Development, Python, JavaScript**
 - 📫 How to reach me: **deepakkerav82340@gmail.com**
-- ⚡ Fun fact: **Dive a Deep**
+- ⚡ Fun fact: **Dive in Deep get the identtite**
 
 ---
 
